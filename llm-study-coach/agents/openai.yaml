@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Study Coach"
+  short_description: "按原理、最小实现、代码审查、实验对比的节奏系统学习大模型主题"
+  default_prompt: "按先原理、再最小实现、再代码审查、再控制变量实验、再阶段总结的方式带我学习当前主题。"
